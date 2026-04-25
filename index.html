@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/responsive.css">
+    <link rel="icon" type="image/x-icon" href="/assets/img/favicon.ico">
+    <title>Gestor de Tareas</title>
+</head>
+<body>
+
+    <header>
+        <img src="/assets/img/UCT_logo.png" alt="Logo UCT">
+        <h1>Formulario Agregar Tarea</h1>
+    </header>
+
+    <div class="inscripcion-tarea">
+
+        <div class="modulo">
+            <label for="descripcion">Descripción:</label>
+            <textarea id="descripcion" required></textarea>
+        </div>
+
+        <div class="modulo">
+            <label for="prioridad">Prioridad:</label>
+            <select id="prioridad" required>
+                <option value="">Seleccionar...</option>
+                <option value="alta">Alta</option>
+                <option value="media">Media</option>
+                <option value="baja">Baja</option>
+            </select>
+        </div>
+
+        <div class="modulo">
+            <label for="fecha">Fecha límite:</label>
+            <input type="date" id="fecha" required>
+        </div>
+
+        <button type="submit" id="btn-agregar">Agregar Tarea</button>
+    </div> 
+
+    <div class="contenedor-estadisticas">
+
+        <div class="columna" id="pendiente">
+            <h3>Pendientes: <span class="contador">0</span></h3>
+            <div class="tareas-container"></div>
+        </div>
+
+        <div class="columna" id="en-progreso">
+            <h3>En progreso: <span class="contador">0</span></h3>
+            <div class="tareas-container"></div>
+        </div>
+
+        <div class="columna" id="completadas">
+            <h3>Completadas: <span class="contador">0</span></h3>
+            <div class="tareas-container"></div>
+        </div>
+    </div>
+
+    <footer>
+        <h5>Luis Cerda | <a href="https://github.com/Nylarion" target="_blank">Mi GitHub</a> </h5>
+    </footer>
+
+    <script src="/assets/js/script.js"></script>
+</body>
+</html>

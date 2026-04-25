@@ -1,0 +1,48 @@
+/* --- TABLETS (Pantallas menores a 1024px) --- */
+@media (max-width: 1024px) {
+    .contenedor-estadisticas {
+        margin: 0 20px 100px 20px; /* Reducimos márgenes laterales */
+        gap: 15px;
+    }
+
+    #pendiente, #en-progreso, #completadas {
+        padding: 20px 40px; /* Bajamos el padding exagerado de 100px */
+    }
+}
+
+/* --- CELULARES (Pantallas menores a 768px) --- */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .inscripcion-tarea {
+        margin: 20px; /* Menos margen en el formulario */
+    }
+
+    .modulo {
+        padding: 20px; /* Inputs más compactos */
+        margin: 10px 0;
+    }
+
+    .contenedor-estadisticas {
+        flex-direction: column; /* ¡Truco clave! Las tarjetas ahora van una debajo de otra */
+        margin: 0 20px 80px 20px;
+    }
+
+    #pendiente, #en-progreso, #completadas {
+        padding: 20px; /* Padding normal para móviles */
+        width: auto;   /* Que ocupen el ancho disponible */
+    }
+
+    footer {
+        font-size: 0.8rem;
+        height: auto;
+        padding: 10px 0;
+    }
+    
+    /* Ajuste para que el contenido no quede oculto tras el footer fijo */
+    body {
+        margin-bottom: 70px;
+    }
+}
