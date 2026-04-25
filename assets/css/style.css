@@ -1,3 +1,10 @@
+:root {
+  --espacio-xs: 0.5rem;
+  --espacio-sm: 1rem;
+  --espacio-md: 1.5rem;
+  --espacio-lg: 2rem;
+}
+
 body{
     margin: 0px;
     padding: 0px;
